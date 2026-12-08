@@ -2,7 +2,7 @@
 .invite {
 	height: 120vh;
 	padding: 100px;
-	background: linear-gradient(to right, #6372ff 0%, #5ca9fb 100%);
+	background: linear-gradient(to right, var(--accent-dark) 0%, var(--accent-light) 100%);
 	color: rgba(255,255,255,.75);
 }
 .invite .section-title {
